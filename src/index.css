@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: Poppins, sans-serif;
+  --spacing-container: 15px; /* Maps to container padding */
+  --breakpoint-xs: 480px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 960px;
+  --breakpoint-xl: 1310px;
+  --color-primary: #2b2594; /* Indigo-600 */
+}
+
+/* Optional: Apply container padding */
+@layer utilities {
+  .container {
+    padding: var(--spacing-container);
+  }
+}
